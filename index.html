@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Matizchi</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./game.css">
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="hud" hidden>
+  <div id="track"><i class="d foe"></i><i class="d me"></i><span id="tl"></span></div>
+  <div id="clock"></div>
+  <button id="bpause" data-act="pause" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M7 4h4v16H7zM14 4h4v16h-4z"/></svg></button>
+  <button id="bcam" data-act="cam" aria-label="Camera"><svg viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4v13H3zM12 9a4 4 0 100 8 4 4 0 000-8z" fill-rule="evenodd"/></svg></button>
+  <div id="coach"><b></b><span></span></div>
+  <div id="msg" role="status"></div>
+  <div id="wait"></div>
+  <canvas id="tach"></canvas>
+  <div id="heat"><i></i><span></span></div>
+  <div id="pc" class="pedal"><i></i><b></b><kbd>Space</kbd></div>
+  <div id="pg" class="pedal"><i></i><b></b><kbd>W</kbd></div>
+  <div id="gate"></div>
+  <button id="key"><svg viewBox="0 0 24 24"><path d="M14.5 3a6.5 6.5 0 00-6.2 8.5L2 17.8V22h4.5v-2.500H9V17h2.200l1.300-1.300A6.500 6.500 0 1014.500 3zm2 3a1.800 1.800 0 110 3.600 1.800 1.800 0 010-3.600z"/></svg><span></span><kbd>R</kbd></button>
+</div>
+<div id="ui"></div>
+<div id="rot"></div>
+<div id="load"><b>Matizchi</b><div><i></i></div><span></span></div>
+<script src="./tezcode-sdk.js"></script>
+<script src="./game.js"></script>
+</body>
+</html>
