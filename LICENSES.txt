@@ -5,6 +5,8 @@ Skies: belfast_sunset, kloofendal_48d_partly_cloudy, qwantani_dawn, qwantani_dus
 Trees and leaf textures: made with EZ-Tree, MIT.
 3D people and their animations: Microsoft Rocketbox, MIT, converted and simplified.
 three.js: MIT. Fonts Unbounded and Golos Text: SIL Open Font License 1.1.
+City map (Abdulla Qodiriy street, Tashkent): contains information from OpenStreetMap, (c) OpenStreetMap contributors, made available under the Open Database License 1.0, https://opendatacommons.org/licenses/odbl/1-0/ , https://www.openstreetmap.org/copyright . The derived map files assets/city/qodiriy.bin, houses.bin and street.bin are available under the same licence.
+Building colours, roofs, fences and road furniture were modelled by eye from street-level images by georgiysys on Mapillary, January 2023, https://www.mapillary.com , CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ . No image is included in the game. Shop signs and billboards are invented.
 Cars, track, garage and sounds were made for this game.
 
 ======================================================================
